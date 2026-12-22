@@ -1,0 +1,6 @@
+*.exe
+*.mp4
+__pycache__/
+build/
+dist/
+*.spec

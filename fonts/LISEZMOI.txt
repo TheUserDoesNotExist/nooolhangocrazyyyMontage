@@ -1,0 +1,2 @@
+Polices libres de Google Fonts (github.com/google/fonts) : licence SIL OFL 1.1, sauf Special Elite et Permanent Marker (Apache 2.0).
+Utilisables dans des videos, meme monetisees. Archivo, Montserrat et Cinzel : graisse fixe extraite de la police variable.
